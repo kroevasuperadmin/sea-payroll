@@ -92,3 +92,5 @@ https://usetiba.vercel.app _(devnet)_ — agent demo at https://usetiba.vercel.a
   custodial backend — the employer's own wallet signs and pays directly. In agent mode
   the agent's keypair is a normal Solana keypair; on mainnet it would hold only the
   operating float needed for its task queue, same as any automated payment system.
+
+To strip AI co-author and "Generated with/by" lines from your commit messages, enable the repo hook once with `git config core.hooksPath .githooks`.
